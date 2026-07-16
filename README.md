@@ -1,95 +1,71 @@
-# <h1 align="center">⚔️ Hi, I'm Ritik Rahul ⚔️</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Aspiring+Full+Stack+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Learning+Something+New+Every+Day;Code+Like+A+Swordsman+⚔️" />
+# 👋 Hi, I'm Ritik Rahul
+
+### 🌱 Beginner Web Developer | Passionate Learner
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Learning+Every+Day+🚀;Future+Full+Stack+Developer" alt="Typing SVG" />
 </p>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-```python
-class RitikRahul:
+Hi! I'm **Ritik Rahul**, a beginner programmer who loves learning new technologies and building projects.
 
-    def __init__(self):
-        self.name = "Ritik Rahul"
-        self.role = "Aspiring Full Stack Developer"
-        self.editor = "Visual Studio Code"
+I started my coding journey with **HTML** and **CSS**, then learned **JavaScript** and **Python**. I'm constantly practicing by creating small projects and improving my problem-solving skills.
 
-        self.languages = [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Python"
-        ]
-
-    def motto(self):
-        return "Practice • Build • Improve • Repeat"
-```
+My goal is to become a **Full Stack Web Developer** and build useful, real-world applications.
 
 ---
 
-## ⚔️ About Me
-
-* 🌱 Learning **Full Stack Web Development**
-* 💻 I enjoy building responsive and modern websites.
-* 🚀 I love learning new technologies and improving my coding skills every day.
-* 📚 Currently focusing on JavaScript and Python.
-* 🎯 Goal: Become a professional Full Stack Developer.
-
----
-
-## 🛠️ Tech Stack
+## 🚀 Skills
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,python,git,github,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,python,git,github,vscode" />
 </p>
 
 ---
 
-# 🚀 Projects
+## 📚 Currently Learning
 
-### 🔐 Responsive Login Form
-
-* Responsive UI
-* Clean design
-* HTML & CSS
-
-### ✅ Task Manager
-
-* Add and manage tasks
-* Responsive layout
-* HTML, CSS & JavaScript
-
-### 🧮 Calculator
-
-* Calculator interface
-* Responsive design
-* HTML, CSS & JavaScript
-
-### 👤 Profile Card
-
-* Modern profile card
-* Flexbox layout
-
-### 🌐 Landing Page
-
-* Responsive website
-* Mobile-friendly design
-
-### 🎨 UI Design Clones
-
-* Recreated modern UI designs using HTML & CSS
-
-### 🌍 GitHub Pages
-
-* Deployed static websites using GitHub Pages
+* 🌐 Responsive Web Design
+* ⚡ JavaScript
+* 🐍 Python
+* 🛠 Git & GitHub
+* 💡 Problem Solving
 
 ---
 
-## 📈 GitHub Stats
+## 💻 Projects
+
+* 🔐 Responsive Login Form
+* ✅ Task Manager
+* 🧮 Calculator
+* 👤 Profile Card
+* 🌐 Responsive Landing Pages
+* 🎨 UI Design Practice
+
+More exciting projects are coming soon!
+
+---
+
+## 🎯 My Goals
+
+* ✅ Improve my HTML, CSS, JavaScript, and Python skills.
+* 🚀 Learn React.js.
+* 🌐 Learn Backend Development (Node.js & Express.js).
+* 🗄️ Learn MongoDB and SQL.
+* 💼 Build full-stack web applications.
+* 🤝 Contribute to open-source projects.
+* ⭐ Grow my GitHub profile with more projects.
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
 
@@ -107,99 +83,35 @@ class RitikRahul:
 
 ---
 
-## 🏆 GitHub Contributions
+## 🌟 Fun Fact
 
 ```text
-✅ 116+ Contributions
-
-Every commit is a step toward becoming a better developer.
-Consistency is my strongest skill.
+while (!success) {
+    learn();
+    practice();
+    buildProjects();
+    neverGiveUp();
+}
 ```
 
 ---
 
-## 📖 Current Learning
-
-* JavaScript
-* Python
-* Responsive Web Design
-* Git & GitHub
-
----
-
-# 🚀 Future Roadmap
-
-```text
-📂 VS Code Journey
-
-├── HTML
-│   ├── Portfolio Website
-│   ├── Landing Pages
-│   ├── Responsive Websites
-│   └── Advanced Forms
-│
-├── CSS
-│   ├── Advanced Animations
-│   ├── Grid Layout
-│   ├── Glassmorphism
-│   ├── Tailwind CSS
-│   └── Beautiful UI Design
-│
-├── JavaScript
-│   ├── DOM Manipulation
-│   ├── Weather App
-│   ├── Notes App
-│   ├── Expense Tracker
-│   ├── API Projects
-│   └── Authentication
-│
-├── Python
-│   ├── Object-Oriented Programming
-│   ├── Automation
-│   ├── File Handling
-│   ├── APIs
-│   └── Mini Projects
-│
-├── Full Stack
-│   ├── React.js
-│   ├── Node.js
-│   ├── Express.js
-│   ├── MongoDB
-│   ├── SQL
-│   └── REST APIs
-│
-└── Future Goals
-    ├── Open Source Contributions
-    ├── Internship
-    ├── Build 50+ Projects
-    ├── Learn AI Basics
-    └── Become a Full Stack Developer
-```
-
----
-
-## 🎯 2026 Goals
-
-* 🚀 Build 25+ real-world projects
-* ⭐ Reach 500+ GitHub contributions
-* 📚 Master JavaScript
-* ⚛️ Learn React.js
-* 🌐 Learn Backend Development
-* 🧠 Improve Data Structures & Algorithms
-* 🤝 Contribute to Open Source
-
----
-
-## 💬 Favorite Quote
-
-> **"Discipline beats talent when talent doesn't stay consistent."**
-
----
+## 📫 Connect With Me
 
 <p align="center">
-
-### ⚔️ Thanks for visiting my profile!
-
-*"Keep learning, keep building, and never stop improving."*
-
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
 </p>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+**"Every expert was once a beginner. Every project is one step closer to success."** 🚀
+
+⭐ Don't forget to check out my repositories!
+
+</div>
