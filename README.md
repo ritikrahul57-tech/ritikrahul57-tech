@@ -1,125 +1,119 @@
-<h1 align="center">Hi 👋, I'm Ritik Rahul</h1>
-<h3 align="center">A Beginner Developer Learning HTML, CSS & Python</h3>
+<h1 align="center">Hi there, I'm Ritik Rahul 👋</h1>
+
+
 
 <p align="center">
-  <img src="https://img.shields.io/badge/New%20Developer-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning%20Every%20Day-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Goal-Full%20Stack%20Developer-orange?style=for-the-badge" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Beginner+in+Programming;Learning+HTML+%26+CSS;Exploring+Python;Diving+into+JavaScript" alt="Typing SVG" />
+
 </p>
 
----
 
-## 👨‍💻 About Me
-
-I am a beginner programmer who enjoys learning and building projects. I currently have knowledge of **HTML, CSS, and Python**, and I am continuously improving my skills by creating new projects and exploring web development.
-
-- 🌱 Currently learning and practicing programming every day
-- 💻 Interested in Web Development
-- 🎯 Goal: Become a skilled Full-Stack Developer
-- 📚 Always eager to learn new technologies
-
----
-
-## 🚀 Skills
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css" />
-</p>
-
-### Programming
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-## 📚 Current Learning Journey
-
-✅ Building responsive websites with HTML & CSS
-
-✅ Improving Python problem-solving skills
-
-✅ Learning Git and GitHub workflows
-
-✅ Working on personal projects
-
----
-
-## 📂 Projects
-
-### 🌐 Web Projects
-- Responsive Landing Pages
-- Login Forms
-- Profile Cards
-- Calculator UI
-- Task Manager UI
-
-🚀 More projects coming soon!
-
----
-
-## 🎯 2026 Goals
-
-⭐ Learn JavaScript
-
-⭐ Build real-world web applications
-
-⭐ Contribute to open-source projects
-
-⭐ Create a strong developer portfolio
-
----
-
-## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true" />
+
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400">
+
 </p>
+
+
+
+---
+
+
+
+### 🚀 About Me
+
+
+
+- 🌱 I'm currently a **beginner** exploring the world of programming  
+
+- 💻 Languages I've learned so far: **HTML, CSS, Python, JavaScript**  
+
+- 📚 Always curious and eager to learn new things  
+
+- 🎯 Goal: To become a confident full-stack developer  
+
+- 📫 How to reach me: *add your email or social link here*
+
+
+
+---
+
+
+
+### 🛠️ Languages & Tools
+
+
+
+<p align="left">
+
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+
+</p>
+
+
+
+---
+
+
+
+### 📊 GitHub Stats
+
+
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical" width="48%" />
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=radical" width="48%" />
+
 </p>
 
----
 
-## 🌐 Connect With Me
 
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
+<p align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=radical" />
+
 </p>
 
----
 
-### 💡 Quote
-
-> Consistency today, Better tomorrow. 💡
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to check out my repositories and follow my learning journey.## Hi there 👋
 
-<!--
-**ritikrahul57-tech/ritikrahul57-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### 🔥 Streak & Activity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+<p align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=your-username&theme=react-dark" />
+
+</p>
+
+
+
+---
+
+
+
+<p align="center">
+
+  <img src="https://komarev.com/ghpvc/?username=your-username&style=flat-square&color=blue" alt="Profile views" />
+
+</p>
+
+
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+
+
