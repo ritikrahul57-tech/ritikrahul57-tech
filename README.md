@@ -1,6 +1,6 @@
 <!--
 
-  ⚔️ RITIK RAHUL — GITHUB PROFILE README ⚔️
+  RITIK RAHUL — GITHUB PROFILE README
 
   Replace YOUR_GITHUB_USERNAME everywhere below with your actual GitHub username
 
@@ -14,13 +14,13 @@
 
 
 
-# ⚔️ **RITIK RAHUL** ⚔️
+# 🚀 **RITIK RAHUL** 🚀
 
-### *"I've got nothing to lose. My only reason for living is to become the world's strongest swordsman!"* — Roronoa Zoro
+### *"Every expert was once a beginner. Every pro was once an amateur."*
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=32&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=650&lines=Lost+in+life...+but+never+lost+in+code.;Three-Sword+Style%3A+HTML+%2B+CSS+%2B+JavaScript;Cutting+through+bugs+one+commit+at+a+time.;Future+Swordsman+of+Full-Stack+Development." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=650&lines=Building+my+future%2C+one+line+of+code+at+a+time.;Small+steps+today%2C+big+things+tomorrow.;Consistency+beats+talent.;Future+Full-Stack+Developer+in+the+making." alt="Typing SVG" />
 
 
 
@@ -32,35 +32,35 @@
 
 
 
-## 🗡️ **ABOUT ME**
+## 💡 **ABOUT ME**
 
 
 
 ```
 
-> class Warrior:
+> class Developer:
 
 >     def __init__(self):
 
 >         self.name = "Ritik Rahul"
 
->         self.style = "Three Sword Style"
+>         self.mindset = "Never stop learning"
 
->         self.weapons = ["HTML", "CSS", "JavaScript", "Python"]
+>         self.tools = ["HTML", "CSS", "JavaScript", "Python"]
 
->         self.goal = "Become the strongest developer alive"
+>         self.goal = "Become a skilled full-stack developer"
 
 >
 
->     def motto(self):
+>     def motivation(self):
 
->         return "Nothing happened."
+>         return "Discipline today. Success tomorrow."
 
 ```
 
 
 
-I'm a **beginner developer** training in the dojo of code, wielding **HTML, CSS, Python, and JavaScript** as my three swords (plus one in reserve 😄). Just like Zoro trains relentlessly to become the world's greatest swordsman, I'm training daily to become a great developer — sharpening my skills one project, one bug, one commit at a time.
+I'm a **beginner developer** who believes in showing up every single day and getting a little better. I've built my foundation with **HTML, CSS, Python, and JavaScript**, and I'm now working toward becoming a confident, well-rounded developer — one project, one bug, one commit at a time. Progress over perfection.
 
 
 
@@ -102,7 +102,7 @@ I'm a **beginner developer** training in the dojo of code, wielding **HTML, CSS,
 
 
 
-## 🏯 **COMPLETED TRAINING ARCS (PROJECTS)**
+## 🏆 **PROJECTS I'VE COMPLETED**
 
 
 
@@ -220,31 +220,31 @@ I'm a **beginner developer** training in the dojo of code, wielding **HTML, CSS,
 
 
 
-## 🔥 **NEXT TRAINING SAGA — WHAT I'M LEARNING NEXT IN VS CODE**
+## 🔥 **WHAT'S NEXT — MY ROADMAP IN VS CODE**
 
 
 
-> *"A real man doesn't think about the risks he faces — he follows his own path, no matter what."*
+> *"Success is the sum of small efforts, repeated day in and day out."*
 
 
 
 ```
 
-⚔️ React.js               → Building dynamic, component-based UIs
+🎯 React.js               → Building dynamic, component-based UIs
 
-⚔️ Advanced Git & GitHub   → Collaboration, pull requests, open source
+🎯 Advanced Git & GitHub   → Collaboration, pull requests, open source
 
-⚔️ Data Structures & Algo  → Sharpening my problem-solving blade
+🎯 Data Structures & Algo  → Sharpening my problem-solving skills
 
-⚔️ Node.js & Backend       → Learning server-side development
+🎯 Node.js & Backend       → Learning server-side development
 
-⚔️ API Integration         → Connecting my frontend to real data
+🎯 API Integration         → Connecting my frontend to real data
 
 ```
 
 
 
-I'm setting up these next quests inside **VS Code**, one extension and one project at a time — steadily working toward becoming a full-stack developer.
+I'm setting up these next goals inside **VS Code**, one extension and one project at a time — steadily working toward becoming a full-stack developer. No shortcuts, just consistent effort.
 
 
 
@@ -260,13 +260,13 @@ I'm setting up these next quests inside **VS Code**, one extension and one proje
 
 
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=22C55E&icon_color=22C55E&text_color=ffffff&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=6366F1&icon_color=6366F1&text_color=ffffff&bg_color=0D1117"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=22C55E&text_color=ffffff&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=6366F1&text_color=ffffff&bg_color=0D1117"/>
 
 
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1"/>
 
 
 
@@ -370,11 +370,11 @@ I'm setting up these next quests inside **VS Code**, one extension and one proje
 
 
 
-### ⚔️ *"If I have to sacrifice my dreams for someone else's, that's not the kind of thing I would even consider."* ⚔️
+### 💪 *"Push yourself, because no one else is going to do it for you."* 💪
 
 
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=22C55E&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=6366F1&style=for-the-badge)
 
 
 
