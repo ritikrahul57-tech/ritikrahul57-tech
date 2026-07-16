@@ -1,222 +1,280 @@
-# <h1 align="center">⚔️ RITIK RAHUL ⚔️</h1>
+<!--
+  ⚔️ RITIK RAHUL — GITHUB PROFILE README ⚔️
+  Replace YOUR_GITHUB_USERNAME everywhere below with your actual GitHub 
+username
+  for the stats cards, snake animation, and typing SVG to work correctly.
+-->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Future+Full+Stack+Developer;Learning+Every+Day+Like+Zoro;HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Turning+Ideas+Into+Reality+⚔️" alt="Typing SVG" />
-</p>
+
+<div align="center">
+
+
+<img src="https://media.giphy.com/media/WRQBXSCnEFJIuxktnw/giphy.gif" 
+width="250"/>
+
+
+# ⚔️ **RITIK RAHUL** ⚔️
+### *"I've got nothing to lose. My only reason for living is to become the 
+world's strongest swordsman!"* — Roronoa Zoro
+
+
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=32&
+duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=650&
+lines=Lost+in+life...+but+never+lost+in+code.;Three-Sword+Style%3A+HTML+%2B
++CSS+%2B+JavaScript;Cutting+through+bugs+one+commit+at+a+time.;Future
++Swordsman+of+Full-Stack+Development." alt="Typing SVG" />
+
+
+</div>
+
 
 ---
 
-# ⚔️ "A Sword Is Only As Strong As The One Who Wields It."
 
-> **"I don't pray for an easy life. I train until every challenge becomes easy."**
-> — *Inspired by Roronoa Zoro*
+## 🗡️ **ABOUT ME**
 
----
 
-## 👨‍💻 About Me
-
-```python
-class RitikRahul:
-
-    def __init__(self):
-        self.name = "Ritik Rahul"
-        self.role = "Future Full Stack Developer"
-        self.editor = "VS Code"
-        self.learning = [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Python"
-        ]
-
-    def future(self):
-        return [
-            "React.js",
-            "Node.js",
-            "Express.js",
-            "MongoDB",
-            "SQL",
-            "Git & GitHub",
-            "REST APIs",
-            "Data Structures & Algorithms",
-            "Python Projects",
-            "Open Source",
-            "AI & Machine Learning"
-        ]
+```
+> class Warrior:
+>     def __init__(self):
+>         self.name = "Ritik Rahul"
+>         self.style = "Three Sword Style"
+>         self.weapons = ["HTML", "CSS", "JavaScript", "Python"]
+>         self.goal = "Become the strongest developer alive"
+>
+>     def motto(self):
+>         return "Nothing happened."
 ```
 
----
 
-# ⚡ Tech Stack
+I'm a **beginner developer** training in the dojo of code, wielding **HTML,
+CSS, Python, and JavaScript** as my three swords (plus one in reserve 😄). 
+Just like Zoro trains relentlessly to become the world's greatest swordsman
+I'm training daily to become a great developer — sharpening my skills one 
+project, one bug, one commit at a time.
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html" height="60"/>
-<img src="https://skillicons.dev/icons?i=css" height="60"/>
-<img src="https://skillicons.dev/icons?i=javascript" height="60"/>
-<img src="https://skillicons.dev/icons?i=python" height="60"/>
-<img src="https://skillicons.dev/icons?i=git" height="60"/>
-<img src="https://skillicons.dev/icons?i=github" height="60"/>
-<img src="https://skillicons.dev/icons?i=vscode" height="60"/>
-
-</p>
 
 ---
 
-# 🚀 Projects
 
-✅ Responsive Login Form
+## ⚡ **SKILLS I'VE LEARNED**
 
-✅ Task Manager
 
-✅ Calculator UI
+<div align="center">
 
-✅ Profile Cards
 
-✅ Landing Pages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&
+logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&
+logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?
+style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&
+logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git
+logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&
+logo=github&logoColor=white)
+![Flexbox](https://img.shields.io/badge/Flexbox-38B2AC?style=for-the-badge&
+logo=css3&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-06B6D4?
+style=for-the-badge&logo=css3&logoColor=white)
 
-✅ GitHub Pages Projects
 
-✅ HTML & CSS Practice Projects
+</div>
+
 
 ---
 
-# 📚 Current Mission
 
-```text
-⚔️ Master JavaScript
+## 🏯 **COMPLETED TRAINING ARCS (PROJECTS)**
 
-⚔️ Learn React.js
 
-⚔️ Build Full Stack Applications
+<table>
+<tr>
+<td width="50%">
 
-⚔️ Master Python
 
-⚔️ Solve DSA Problems Daily
+### 🔐 Responsive Login Form
+`HTML` `CSS`
+- User-friendly login UI
+- Icons and modern styling
 
-⚔️ Contribute to Open Source
 
-⚔️ Build Amazing GitHub Projects
+### ✅ Task Manager (To-Do List)
+`HTML` `CSS`
+- Task input section & task list layout
+- Fixed the "Add Task" button sizing
+
+
+### 🧮 Calculator UI
+`HTML` `CSS`
+- Fully responsive calculator design
+
+
+### 👤 Profile Card
+`HTML` `CSS`
+- Clean user profile layout with image and description
+
+
+### 🎴 Multiple Profile Cards
+`HTML` `CSS`
+- Card layouts built using Flexbox
+
+
+</td>
+<td width="50%">
+
+
+### 🌐 Landing Pages
+`HTML` `CSS`
+- Responsive webpage layouts based on design images
+
+
+### 📱 Responsive Web Pages
+`HTML` `CSS` `Flexbox`
+- Learned Media Queries
+- Mobile-friendly layouts
+
+
+### 🎨 UI Design Clones
+`HTML` `CSS`
+- Recreated several UI designs from screenshots
+
+
+### 🌍 GitHub Pages Website
+`Deployment`
+- Learned to deploy static websites using GitHub Pages
+
+
+### 📂 Git & GitHub Practice
+`Git` `GitHub`
+- Repos, commits, push, branches, and workflow
+- Fixed Git configuration and push issues
+
+
+</td>
+</tr>
+</table>
+
+
+---
+
+
+## 🔥 **NEXT TRAINING SAGA — WHAT I'M LEARNING NEXT IN VS CODE**
+
+
+> *"A real man doesn't think about the risks he faces — he follows his own 
+path, no matter what."*
+
+
+```
+⚔️ React.js               → Building dynamic, component-based UIs
+⚔️ Advanced Git & GitHub   → Collaboration, pull requests, open source
+⚔️ Data Structures & Algo  → Sharpening my problem-solving blade
+⚔️ Node.js & Backend       → Learning server-side development
+⚔️ API Integration         → Connecting my frontend to real data
 ```
 
----
 
-# ⚔️ VS Code Journey
+I'm setting up these next quests inside **VS Code**, one extension and one 
+project at a time — steadily working toward becoming a full-stack developer
 
-```text
-📂 VS Code
-
-├── HTML
-│   ├── Portfolio Website
-│   ├── Login Form
-│   ├── Calculator
-│   └── Landing Page
-│
-├── CSS
-│   ├── Flexbox
-│   ├── Grid
-│   ├── Responsive Design
-│   └── Animations
-│
-├── JavaScript
-│   ├── DOM Projects
-│   ├── Todo App
-│   ├── Weather App
-│   ├── Calculator Logic
-│   └── API Projects
-│
-├── Python
-│   ├── OOP
-│   ├── Mini Projects
-│   ├── Automation
-│   └── Problem Solving
-│
-└── Future
-    ├── React
-    ├── Node.js
-    ├── Express
-    ├── MongoDB
-    ├── SQL
-    ├── AI
-    └── Full Stack Development
-```
 
 ---
 
-# 📈 GitHub Stats
 
-<p align="center">
+## 📊 **GITHUB STATS**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<div align="center">
 
-</p>
 
----
+<img height="180em" src="https://github-readme-stats.vercel.app/api?
+username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&
+hide_border=true&title_color=22C55E&icon_color=22C55E&text_color=ffffff&
+bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/
+top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&
+hide_border=true&title_color=22C55E&text_color=ffffff&bg_color=0D1117"/>
 
-<p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?
+user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true&
+background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E"/>
 
-</p>
 
----
+</div>
 
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg">
-
-</p>
 
 ---
 
-# ⚔️ Zoro's Code
 
-```cpp
-while(true)
-{
-    Train();
+## 🐍 **CONTRIBUTION SNAKE**
 
-    Code();
 
-    Learn();
+<div align="center">
 
-    Improve();
 
-    if(success)
-        break;
-}
-```
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/
+YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" 
+width="100%"/>
+
+
+</div>
+
+
+<!--
+  To activate the snake animation above, add this GitHub Action workflow
+  to a repo named exactly YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME:
+
+
+  .github/workflows/snake.yml
+  ------------------------------------------------
+  name: Generate Snake
+  on:
+    schedule:
+      - cron: "0 */6 * * *"
+    workflow_dispatch:
+    push:
+      branches: [ main ]
+
+
+  jobs:
+    build:
+      runs-on: ubuntu-latest
+      permissions:
+        contents: write
+      steps:
+        - uses: Platane/snk/svg-only@v3
+          with:
+            github_user_name: YOUR_GITHUB_USERNAME
+            outputs: |
+              dist/github-contribution-grid-snake-dark.svg?
+palette=github-dark
+        - uses: crazy-max/ghaction-github-pages@v4
+          with:
+            target_branch: output
+            build_dir: dist
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  ------------------------------------------------
+-->
+
 
 ---
 
-# 🎯 Future Goals
 
-🔥 Become a Full Stack Developer
+<div align="center">
 
-🔥 Master React & Node.js
 
-🔥 Build Real World Projects
+### ⚔️ *"If I have to sacrifice my dreams for someone else's, that's not th
+kind of thing I would even consider."* ⚔️
 
-🔥 Learn AI & Machine Learning
 
-🔥 Become an Open Source Contributor
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&
+color=22C55E&style=for-the-badge)
 
-🔥 Create Beautiful UI/UX Designs
 
-🔥 Never Stop Learning
+</div>
 
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=footer&text=Keep%20Coding%20Like%20Zoro%20⚔️&fontColor=ffffff&fontSize=35"/>
-
-</p>
-
-<p align="center">
-⚔️ "The pain of discipline is temporary. The pride of mastery lasts forever."
-</p>
