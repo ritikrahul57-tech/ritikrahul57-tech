@@ -1,47 +1,58 @@
 <h1 align="center">Hi 👋, I'm Ritik Rahul</h1>
 
-<h3 align="center">🌱 Beginner Frontend & Python Developer | Passionate About Learning Programming</h3>
+<h3 align="center">💻 Beginner Web Developer | Python Learner | Future Full Stack Developer 🚀</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Future+Full+Stack+Developer;Always+Learning+New+Things!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Learning+Something+New+Every+Day!;Dreaming+Big+%F0%9F%9A%80" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 👋 Hi, I'm **Ritik Rahul**
-- 🌱 I am a **Beginner Programmer**
-- 💻 Currently learning **Web Development** and **Python**
-- 🚀 I have completed:
-  - ✅ HTML
-  - ✅ CSS
-  - ✅ JavaScript
-  - ✅ Python
-- 📚 Every day I try to improve my coding skills.
-- 🎯 Goal: Become a **Full Stack Developer**
-- 💡 I enjoy creating websites and learning new technologies.
-- ⚡ Fun Fact: *Every expert was once a beginner.*
+```python
+class RitikRahul:
+
+    def __init__(self):
+        self.name = "Ritik Rahul"
+        self.role = "Beginner Programmer"
+        self.learning = [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+        ]
+
+    def goal(self):
+        return "Become a Full Stack Developer 🚀"
+```
+
+- 🌱 Beginner Programmer
+- 💻 Passionate about Web Development
+- 📚 Learning something new every day
+- 🚀 Building projects to improve my skills
+- 🎯 Goal: Become a Professional Full Stack Developer
+- ⚡ Fun Fact: Every expert was once a beginner.
 
 ---
 
-## 🚀 Languages & Tools
+# 🛠 Languages & Tools
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html" height="60"/>
-<img src="https://skillicons.dev/icons?i=css" height="60"/>
-<img src="https://skillicons.dev/icons?i=javascript" height="60"/>
-<img src="https://skillicons.dev/icons?i=python" height="60"/>
-<img src="https://skillicons.dev/icons?i=git" height="60"/>
-<img src="https://skillicons.dev/icons?i=github" height="60"/>
-<img src="https://skillicons.dev/icons?i=vscode" height="60"/>
+<img src="https://skillicons.dev/icons?i=html" width="60"/>
+<img src="https://skillicons.dev/icons?i=css" width="60"/>
+<img src="https://skillicons.dev/icons?i=javascript" width="60"/>
+<img src="https://skillicons.dev/icons?i=python" width="60"/>
+<img src="https://skillicons.dev/icons?i=git" width="60"/>
+<img src="https://skillicons.dev/icons?i=github" width="60"/>
+<img src="https://skillicons.dev/icons?i=vscode" width="60"/>
 
 </p>
 
 ---
 
-## 📖 Currently Learning
+# 📚 Currently Learning
 
 - 🌐 Responsive Web Design
 - ⚡ Advanced JavaScript
@@ -51,82 +62,76 @@
 
 ---
 
-## 📂 My Projects
+# 🚀 My Beginner Projects
 
-| Project | Description |
-|----------|-------------|
-| 🌐 Portfolio Website | Personal portfolio using HTML & CSS |
-| ✅ Task Manager | Simple task management web application |
-| 🔐 Login Form | Responsive Login Page |
-| 🎨 Landing Page | Modern Landing Page |
-| 🐍 Python Programs | Beginner Python practice programs |
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
-
-</p>
+| Project | Technology |
+|---------|------------|
+| 🔐 Login Form | HTML & CSS |
+| ✅ Task Manager | HTML CSS JavaScript |
+| 🌐 Landing Page | HTML CSS |
+| 👤 Portfolio Website | HTML CSS JavaScript |
+| 🐍 Python Practice | Python |
 
 ---
 
-## 💻 Most Used Languages
+# 🎯 My Goals
 
-<p align="center">
+✅ Improve HTML & CSS
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+✅ Learn JavaScript deeply
 
-</p>
+✅ Build Real Projects
 
----
+✅ Learn React
 
-## 🐍 Contribution Snake
+✅ Learn Backend
 
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-
-</p>
+✅ Become Full Stack Developer
 
 ---
 
-## 🌍 Connect With Me
+# 📈 Coding Journey
+
+```
+HTML        ██████████ 100%
+
+CSS         ██████████ 100%
+
+JavaScript  ███████░░░ 70%
+
+Python      ███████░░░ 70%
+
+Git/GitHub  ██████░░░░ 60%
+```
+
+---
+
+# 💡 Quote
+
+> **"Success comes from consistency, not perfection."**
+
+---
+
+# 📫 Connect With Me
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://skillicons.dev/icons?i=github"/>
+<a href="https://github.com/ritikrahul57-tech">
+<img src="https://skillicons.dev/icons?i=github" width="55"/>
 </a>
 
 </p>
 
 ---
 
-## 💬 Favorite Quote
+<h2 align="center">
 
-> **"The only way to become stronger is to keep moving forward."**
+⭐ Thanks for Visiting My Profile ⭐
 
----
-
-## 🔥 Visitor Count
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge"/>
-
-</p>
-
----
+</h2>
 
 <h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
-</h3>
 
-<p align="center">
-Keep Learning • Keep Building • Never Give Up 🚀
-</p>
+Keep Learning 📚 • Keep Building 💻 • Never Give Up 🚀
+
+</h3>
