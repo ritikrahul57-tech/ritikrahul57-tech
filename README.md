@@ -1,137 +1,239 @@
-<h1 align="center">Hi 👋, I'm Ritik Rahul</h1>
 
-<h3 align="center">💻 Beginner Web Developer | Python Learner | Future Full Stack Developer 🚀</h3>
+<!-- ===================================================== -->
+<!--              RITIK RAHUL | GITHUB PROFILE              -->
+<!--                   CYBERPUNK EDITION                    -->
+<!-- ===================================================== -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Learning+Something+New+Every+Day!;Dreaming+Big+%F0%9F%9A%80" />
-</p>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050505,40:301060,75:0066CC,100:00E5FF&text=RITIK%20RAHUL&fontSize=65&fontColor=ffffff&animation=twinkling&stroke=00D9FF&strokeWidth=2&desc=THE%20JOURNEY%20OF%20A%20DEVELOPER&descSize=16&descAlignY=70"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=800&height=60&lines=HELLO+WORLD!+I'M+RITIK+RAHUL;AI+%26+DATA+SCIENCE+STUDENT;BUILDING+MY+FUTURE+WITH+CODE;HTML+%7C+CSS+%7C+JAVASCRIPT+%7C+PYTHON;FUTURE+FULL+STACK+DEVELOPER+%F0%9F%9A%80" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ritikrahul57-tech&label=PROFILE%20VISITORS&color=00D9FF&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/ritikrahul57-tech?style=for-the-badge&color=7B2FFF&label=FOLLOWERS"/>
+
+</div>
 
 ---
 
-# 👨‍💻 About Me
+<div align="center">
 
-```python
-class RitikRahul:
+# `01` — SYSTEM INITIALIZED
 
-    def __init__(self):
-        self.name = "Ritik Rahul"
-        self.role = "Beginner Programmer"
-        self.learning = [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Python"
-        ]
+### 👨‍💻 WHO AM I?
 
-    def goal(self):
-        return "Become a Full Stack Developer 🚀"
+</div>
+
+```text
+╔══════════════════════════════════════════════╗
+║             DEVELOPER PROFILE                ║
+╠══════════════════════════════════════════════╣
+║                                              ║
+║  NAME       : Ritik Rahul                    ║
+║  ROLE       : Beginner Programmer            ║
+║  DEPARTMENT : AI & Data Science              ║
+║  STATUS     : Learning & Building            ║
+║  LOCATION   : India                          ║
+║                                              ║
+║  MISSION    : Full Stack Developer           ║
+║  MINDSET    : Never Stop Learning            ║
+║                                              ║
+╚══════════════════════════════════════════════╝
 ```
 
-- 🌱 Beginner Programmer
-- 💻 Passionate about Web Development
-- 📚 Learning something new every day
-- 🚀 Building projects to improve my skills
-- 🎯 Goal: Become a Professional Full Stack Developer
-- ⚡ Fun Fact: Every expert was once a beginner.
+Hey! 👋 I'm **Ritik Rahul**, a passionate programmer and an AI & Data Science student.
+
+I'm currently exploring the world of programming, web development and technology.
+
+I believe that every line of code is another step towards becoming a better developer.
+
+- 💻 I love creating websites and experimenting with code.
+- 🌱 Currently improving my JavaScript skills.
+- 🐍 Exploring Python from fundamentals to OOP.
+- ⚡ Interested in web development and creative projects.
+- 🎯 My goal is to become a Full Stack Developer.
+- 🔥 Consistency is my biggest strength.
 
 ---
 
-# 🛠 Languages & Tools
+<div align="center">
 
-<p align="center">
+# `02` — TECHNOLOGY DATABASE
 
-<img src="https://skillicons.dev/icons?i=html" width="60"/>
-<img src="https://skillicons.dev/icons?i=css" width="60"/>
-<img src="https://skillicons.dev/icons?i=javascript" width="60"/>
-<img src="https://skillicons.dev/icons?i=python" width="60"/>
-<img src="https://skillicons.dev/icons?i=git" width="60"/>
-<img src="https://skillicons.dev/icons?i=github" width="60"/>
-<img src="https://skillicons.dev/icons?i=vscode" width="60"/>
+### ⚡ MY TECH STACK
 
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" />
 
----
+<br/>
 
-# 📚 Currently Learning
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
-- 🌐 Responsive Web Design
-- ⚡ Advanced JavaScript
-- 🐍 Python Projects
-- 🔥 Git & GitHub
-- 💻 Frontend Development
+</div>
 
----
+### 🧠 Programming Knowledge
 
-# 🚀 My Beginner Projects
-
-| Project | Technology |
-|---------|------------|
-| 🔐 Login Form | HTML & CSS |
-| ✅ Task Manager | HTML CSS JavaScript |
-| 🌐 Landing Page | HTML CSS |
-| 👤 Portfolio Website | HTML CSS JavaScript |
-| 🐍 Python Practice | Python |
+| Technology | My Focus |
+|:---|:---|
+| HTML5 | Web Structure |
+| CSS3 | Styling & Animations |
+| JavaScript | Logic & Interactivity |
+| Python | Programming & OOP |
+| Git & GitHub | Version Control |
+| VS Code | Development Environment |
 
 ---
 
-# 🎯 My Goals
+<div align="center">
 
-✅ Improve HTML & CSS
+# `03` — CURRENT OPERATIONS
 
-✅ Learn JavaScript deeply
+### 🚀 WHAT I'M WORKING ON
 
-✅ Build Real Projects
+</div>
 
-✅ Learn React
+```javascript
+const ritik = {
+    currentlyLearning: [
+        "JavaScript",
+        "Python",
+        "Web Development"
+    ],
 
-✅ Learn Backend
+    interests: [
+        "Frontend Development",
+        "Backend Development",
+        "Creative Websites",
+        "Problem Solving"
+    ],
 
-✅ Become Full Stack Developer
+    futureGoals: [
+        "Master JavaScript",
+        "Learn React",
+        "Learn Node.js",
+        "Become a Full Stack Developer"
+    ],
 
----
+    status: "Building something awesome!"
+};
 
-# 📈 Coding Journey
-
+console.log(ritik);
 ```
-HTML        ██████████ 100%
 
-CSS         ██████████ 100%
+---
 
-JavaScript  ███████░░░ 70%
+<div align="center">
 
-Python      ███████░░░ 70%
+# `04` — GITHUB COMMAND CENTER
 
-Git/GitHub  ██████░░░░ 60%
+### 📊 MY GITHUB STATISTICS
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ritikrahul57-tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00E5FF&icon_color=7B2FFF&text_color=FFFFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritikrahul57-tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00E5FF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ritikrahul57-tech&theme=tokyonight&hide_border=true&background=050505&ring=00E5FF&fire=7B2FFF&currStreakLabel=00E5FF"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# `05` — CONTRIBUTION MATRIX
+
+### 🐍 EVERY COMMIT BUILDS MY FUTURE
+
+<img width="100%" src="https://raw.githubusercontent.com/ritikrahul57-tech/ritikrahul57-tech/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# `06` — DEVELOPER ROADMAP
+
+### 🎯 MY NEXT MISSIONS
+
+</div>
+
+```text
+[COMPLETED]
+    |
+    |---- HTML BASICS
+    |
+    |---- CSS & STYLING
+    |
+    |---- PYTHON FUNDAMENTALS
+    |
+    |---- JAVASCRIPT BASICS
+    |
+    V
+[CURRENT MISSION]
+    |
+    |---- Improve JavaScript
+    |
+    |---- Build Real Projects
+    |
+    |---- Practice Problem Solving
+    |
+    V
+[UPCOMING MISSIONS]
+    |
+    |---- Advanced JavaScript
+    |
+    |---- React.js
+    |
+    |---- Node.js
+    |
+    |---- Backend Development
+    |
+    V
+[FINAL DESTINATION]
+    
+    FULL STACK DEVELOPER 🚀
 ```
 
 ---
 
-# 💡 Quote
+<div align="center">
 
-> **"Success comes from consistency, not perfection."**
+# `07` — MY DEVELOPER PHILOSOPHY
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=7B2FFF&center=true&vCenter=true&width=650&lines=Think+Different.;Code+With+Purpose.;Learn+Without+Limits.;Build+Your+Own+Future." />
+
+<br/><br/>
+
+### "Don't compete with others. Compete with the person you were yesterday."
+
+</div>
 
 ---
 
-# 📫 Connect With Me
+<div align="center">
 
-<p align="center">
+# `08` — ESTABLISH CONNECTION
+
+### 🌐 FIND ME ON GITHUB
 
 <a href="https://github.com/ritikrahul57-tech">
-<img src="https://skillicons.dev/icons?i=github" width="55"/>
+<img src="https://img.shields.io/badge/GitHub-ritikrahul57--tech-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+<br/><br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:301060,100:050505&height=150&section=footer&animation=twinkling"/>
 
-<h2 align="center">
+### `SYSTEM STATUS: ALWAYS LEARNING`
 
-⭐ Thanks for Visiting My Profile ⭐
+**THANKS FOR VISITING MY DIGITAL WORLD! 💜**
 
-</h2>
-
-<h3 align="center">
-
-Keep Learning 📚 • Keep Building 💻 • Never Give Up 🚀
-
-</h3>
+</div>
